@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="./spelldb/spelldb.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <nav>
+        <div>
+            <img src="https://potterdb.com/images/logo.svg" alt="" style="width: 100px; height: 100px;">
+        </div>
+        <div style="display: flex; flex-direction: row; justify-content: center;align-items: center; gap: 20px;">
+            <a href="" class="links">About</a>
+            <a href="" class="links">Docs</a>
+            <a href="" class="links">Status</a>
+            <div class="more">
+
+                <span class="plus">➕</span>
+                <div class="plusmore">
+                    <a href="./bookdb/bookdb.html" style="text-decoration: none; font-size: 20px;">Books</a>
+                    <a href="./characterdb/characterdb.html"
+                        style="text-decoration: none; font-size: 20px;">Characters</a>
+                    <a href="./moviedb/moviesdb.html" style="text-decoration: none; font-size: 20px;">Movies</a>
+                    <a href="./potiondb/potiondb.html" style="text-decoration: none; font-size: 20px;">Potions</a>
+                    <a href="./spelldb/spelldb.html" style="text-decoration: none; font-size: 20px;">Spells</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <script>
+
+        const plusIcon = document.querySelector(".plus");
+        const plusMore = document.querySelector(".plusmore");
+
+        let isMenuVisible = false;
+        plusIcon.addEventListener("click", () => {
+            if (isMenuVisible == true) {
+                plusMore.setAttribute("style", "display:none");
+                plusIcon.innerHTML = "➕";
+                isMenuVisible = false;
+            }
+            else {
+                plusMore.setAttribute("style", "display: flex");
+                plusIcon.innerHTML = "❌";
+                isMenuVisible = true;
+            }
+        })
+    </script>
+</body>
+
+</html>
