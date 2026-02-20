@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="characterinfo.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>Character Info</title>
+</head>
+
+<body>
+    <nav>
+        <div>
+            <img src="https://potterdb.com/images/logo.svg" alt="" style="width: 100px; height: 100px;">
+        </div>
+        <div style="display: flex; flex-direction: row; justify-content: center;align-items: center; gap: 20px;">
+            <a href="" class="links">About</a>
+            <a href="" class="links">Docs</a>
+            <a href="" class="links">Status</a>
+            <div class="more">
+
+                <span class="plus">➕</span>
+                <div class="plusmore">
+                    <a href="bookdb.html" style="text-decoration: none; font-size: 20px;">Books</a>
+                    <a href="../characterdb/characterdb.html"
+                        style="text-decoration: none; font-size: 20px;">Characters</a>
+                    <a href="../moviedb/moviesdb.html" style="text-decoration: none; font-size: 20px;">Movies</a>
+                    <a href="../potiondb/potiondb.html" style="text-decoration: none; font-size: 20px;">Potions</a>
+                    <a href="../spelldb/spelldb.html" style="text-decoration: none; font-size: 20px;">Spells</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <section class="section-container">
+        <h1 class="headname"></h1>
+        <div class="sec-1">
+            <img class="sec-1-img" src="">
+            <div class="sec-1-right">
+                <table class="table">
+                    <tbody class="table-body">
+                        <tr class="table-in">
+                            <th>Name</th>
+                            <td class=" name"> </td>
+                        </tr>
+                        <tr class="table-in">
+                            <th>Born</th>
+                            <td class="born "> </td>
+                        </tr>
+                        <tr class="table-in">
+                            <th>Died</th>
+                            <td class="died"> </td>
+                        </tr>
+                        <tr class="table-in">
+                            <th>Gender</th>
+                            <td class="gender"></td>
+                        </tr>
+                        <tr class="table-in">
+                            <th>Species</th>
+                            <td class="species"></td>
+                        </tr>
+                        <tr class="table-in">
+                            <th>Nationality</th>
+                            <td class="nationality"> </td>
+                        </tr>
+                        <tr class="table-in">
+                            <th>Blood status</th>
+                            <td class="blood_status"> </td>
+                        </tr>
+                        <tr class="table-in">
+                            <th>House</th>
+                            <td class="house"> </td>
+                        </tr>
+                        <tr class="table-in">
+                            <th>Eye Color</th>
+                            <td class=""> </td>
+                        </tr>
+                        <tr class="table-in">
+                            <th>Hair Color</th>
+                            <td class="hair_color"> </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="sec-2">
+            <div class="border">
+                <div class="border-in">
+                    <div class="border-in-left">
+                        <b>Family Members</b>
+                        <i class="fa-solid fa-caret-right anshu" onclick="arrowdown(this)"></i>
+                    </div>
+                    <ul class="border-list">
+                        <li class="family_members">
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <div id="container">
+        <div class="loading"></div>
+    </div>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>General</h3>
+            <hr>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Imprint</li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Database Search</h3>
+            <hr>
+            <ul>
+                <li>Books</li>
+                <li>Characters</li>
+                <li>Movies</li>
+                <li>Potions</li>
+                <li>Spells</li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Information</h3>
+            <hr>
+            <ul>
+                <li>API Docs</li>
+                <li>Source</li>
+                <li>Scrabby</li>
+                <li>Sitemap</li>
+            </ul>
+        </div>
+    </div>
+    <p class="copyright">Copyright © Potter DB 2025</p>
+    </footer>
+    <script src="characterinfo.js"></script>
+</body>
+
+</html>

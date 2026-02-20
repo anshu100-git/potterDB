@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <link rel="icon" href="https://i.ebayimg.com/images/g/p-oAAOSwxGZjiSHk/s-l400.jpg">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   <title>Movies | Potter DB</title>
+   <link rel="stylesheet" href="moviesdb.css">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+</head>
+
+<body>
+   <nav>
+      <div>
+         <img src="https://potterdb.com/images/logo.svg" alt="" style="width: 100px; height: 100px;">
+      </div>
+      <div style="display: flex; flex-direction: row; justify-content: center;align-items: center; gap: 20px;">
+         <a href="" class="links">About</a>
+         <a href="" class="links">Docs</a>
+         <a href="" class="links">Status</a>
+         <div class="more">
+
+            <span class="plus">➕</span>
+            <div class="plusmore">
+               <a href="bookdb.html" style="text-decoration: none; font-size: 20px;">Books</a>
+               <a href="../characterdb/characterdb.html" style="text-decoration: none; font-size: 20px;">Characters</a>
+               <a href="../moviedb/moviesdb.html" style="text-decoration: none; font-size: 20px;">Movies</a>
+               <a href="../potiondb/potiondb.html" style="text-decoration: none; font-size: 20px;">Potions</a>
+               <a href="../spelldb/spelldb.html" style="text-decoration: none; font-size: 20px;">Spells</a>
+            </div>
+         </div>
+      </div>
+   </nav>
+   <div class="spellsearch">
+      <h1>Spells Search</h1>
+      <div class="searchbar">
+         <i class="fa-solid fa-magnifying-glass"></i>
+         <input type="search" id="site-search" placeholder="Search...">
+      </div>
+   </div>
+   <section id="section-container"></section>
+   <div id="container">
+      <div class="loading"></div>
+   </div>
+
+   <button id="top">⬆</button>
+   <footer class="site-footer">
+
+      <div class="footer-content">
+         <div class="footer-section">
+            <h3>General</h3>
+            <hr>
+            <ul>
+               <li>Home</li>
+               <li>About</li>
+               <li>Imprint</li>
+            </ul>
+         </div>
+         <div class="footer-section">
+            <h3>Database Search</h3>
+            <hr>
+            <ul>
+               <li>Books</li>
+               <li>Characters</li>
+               <li>Movies</li>
+               <li>Potions</li>
+               <li>Spells</li>
+            </ul>
+         </div>
+         <div class="footer-section">
+            <h3>Information</h3>
+            <hr>
+            <ul>
+               <li>API Docs</li>
+               <li>Source</li>
+               <li>Scrabby</li>
+               <li>Sitemap</li>
+            </ul>
+         </div>
+      </div>
+      <p class="copyright">Copyright © Potter DB 2025</p>
+   </footer>
+   <script src="moviesdb.js"></script>
+</body>
+
+</html>
