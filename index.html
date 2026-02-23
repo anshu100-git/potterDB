@@ -4,9 +4,109 @@
 <head>
     <link rel="stylesheet" href="./spelldb/spelldb.css">
     <meta charset="UTF-8">
+    <link rel="icon" href="https://i.ebayimg.com/images/g/p-oAAOSwxGZjiSHk/s-l400.jpg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>PotterDB</title>
 </head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .frontpage {
+        display: block;
+        margin: auto;
+        background-image: url(https://potterdb.com/_next/static/media/hogwarts_express.64b977d5.jpg);
+        background-position: fixed;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 83vh;
+        width: 95%;
+        border: 1px #0be677 solid;
+        margin-top: 10px;
+        border-radius: 10px;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .frontpage-text h1 {
+        margin-top: 15%;
+        font-size: 3.75rem;
+        line-height: 1;
+    }
+
+    .frontpage-text p {
+        font-size: 1.5rem;
+        line-height: 2rem;
+        font-weight: 100px;
+    }
+
+    .second-section {
+        display: flex;
+        height: fit-content;
+        justify-content: center;
+        margin-bottom: 50px;
+        gap: 20px;
+    }
+
+    .second-section .text {
+        width: 20%;
+        border: 2px white solid;
+        padding: 25px;
+        border-radius: 5px;
+    }
+
+    .second-section .text h2 {
+        font-size: 1.5rem;
+        line-height: 2rem;
+        margin-bottom: 20px;
+    }
+
+    .second-section .text p {
+        font-size: 1.125rem;
+        line-height: 1.75rem;
+    }
+
+    .third-section {
+        border: 2px white solid;
+        text-align: center;
+        width: 85%;
+        margin: auto;
+        border-radius: 5px;
+        padding: 20px;
+        margin-bottom: 40px;
+    }
+
+    .third-section h3 {
+        font-size: 1.5rem;
+        line-height: 3.5rem;
+    }
+
+    .third-section a {
+        font-weight: 550;
+        /* border: 2px white solid; */
+        font-size: 1rem;
+        line-height: 1.1rem;
+        text-decoration: none;
+        background-color: #0be677;
+        padding: 12px 50px;
+        border-radius: 30px;
+
+    }
+
+    .third-section a:hover {
+        background: #08c965;
+
+    }
+
+    .third-section .database {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+</style>
 
 <body>
     <nav>
@@ -31,7 +131,93 @@
             </div>
         </div>
     </nav>
+    <section class="frontpage">
+        <div class="frontpage-text">
+            <h1>Potter DB</h1>
+            <p>A Harry Potter database for all your wizarding needs.</p>
+        </div>
+    </section>
+    <section class="second-section">
+        <div class="text">
+            <h2>What is Potter DB?</h2>
+            <p>Potter DB is an <b>unofficial database </b>dedicated to the magical world of Harry Potter. Our platform
+                offers a vast collection of information about the characters, spells, books, movies, potions, and more.
+                With a seamless and user-friendly interface, combined with an extensive data repository, Potter DB
+                stands as the quintessential haven for both dedicated Potterheads and curious developers. Join us on a
+                spellbinding journey through the intricate tapestry of J.K. Rowling's timeless world</p>
+        </div>
+        <div class="text">
+            <h2>Potter DB: Website</h2>
+            <p>Our intuitive and robust <b>Database Search</b> empowers all users, whether curious Harry Potter fans or
+                developers, to swiftly access information about their beloved books and chapters, characters, or any
+                other specific elements within the enchanting realm of the Harry Potter Universe. With its user-friendly
+                design and accessibility, our search feature ensures that everyone can effortlessly explore and uncover
+                the magic woven within the entangled details of the Harry Potter Universe.</p>
+        </div>
+        <div class="text">
+            <h2>Potter DB: API</h2>
+            <p>The Potter DB: API serves as a powerful tool for developers and fans alike to access our rich data from
+                the Harry Potter Universe. Whether you prefer to use<b> GraphQL</b> or<b> REST</b>, our API provides
+                seamless integration for retrieving detailed information about characters, movies, books, and more from
+                the magical world. To learn more about the endless possibilities of integrating Potter DB's data into
+                your own projects, applications, or websites, take a look at our <u>API Docs</u> to get started.</p>
+        </div>
+        <div class="text">
+            <h2>Where does our data come from?</h2>
+            <p>We take pride in providing accurate and enriched information derived from various open-source
+                repositories. Leveraging our own tool, Scrabby, we are able to collect and aggregate data from reputable
+                sources, such as the <u>Harry Potter Wiki</u>. We then undergo a meticulous process of refining and
+                enhancing the content. This ensures that our users have access to the most reliable and comprehensive
+                repository of data about the Harry Potter Universe.</p>
+        </div>
+    </section>
+    <section class="third-section">
+        <h3>Search our Database</h3>
+        <div class="database">
+            <a href="./bookdb/bookdb.html">7 Books</a>
+            <a href="./characterdb/characterdb.html">5246 Characters</a>
+            <a href="./potiondb/potiondb.html">168 potions</a>
+            <a href="./moviedb/moviesdb.html">11 Movies</a>
+            <a href="./spelldb/spelldb.html">333 Spells</a>
+        </div>
+    </section>
+     <button id="top">⬆</button>
+    <footer class="site-footer">
 
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>General</h3>
+                <hr>
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Imprint</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Database Search</h3>
+                <hr>
+                <ul>
+                    <li>Books</li>
+                    <li>Characters</li>
+                    <li>Movies</li>
+                    <li>Potions</li>
+                    <li>Spells</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Information</h3>
+                <hr>
+                <ul>
+                    <li>API Docs</li>
+                    <li>Source</li>
+                    <li>Scrabby</li>
+                    <li>Sitemap</li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">Copyright © Potter DB 2025</p>
+    </footer>
 
     <script>
 
@@ -51,6 +237,25 @@
                 isMenuVisible = true;
             }
         })
+
+        const btn = document.getElementById("top");
+
+window.addEventListener("scroll", ()=>{
+    if (window.scrollY > 100){
+        btn.style.display = "block";
+        console.log("show")
+    }else{
+        btn.style.display ="none";
+        console.log("hide");
+    }
+})
+
+btn.addEventListener("click", ()=>{
+    window.scrollTo({
+        top:0,
+        behaviour:"smooth"
+    })
+});
     </script>
 </body>
 
