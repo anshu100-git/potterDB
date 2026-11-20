@@ -9,103 +9,290 @@
     <title>PotterDB</title>
 </head>
 <style>
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
+    
+/* ===== COMMON ===== */
 
-    .frontpage {
-        display: block;
-        margin: auto;
-        background-image: url(https://potterdb.com/_next/static/media/hogwarts_express.64b977d5.jpg);
-        background-position: fixed;
-        background-repeat: no-repeat;
-        background-size: cover;
-        height: 83vh;
-        width: 95%;
-        border: 1px #0be677 solid;
-        margin-top: 10px;
-        border-radius: 10px;
-        text-align: center;
-        margin-bottom: 40px;
-    }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    .frontpage-text h1 {
-        margin-top: 15%;
-        font-size: 3.75rem;
-        line-height: 1;
-    }
+html {
+    scroll-behavior: smooth;
+}
 
-    .frontpage-text p {
-        font-size: 1.5rem;
-        line-height: 2rem;
-        font-weight: 100px;
-    }
+body {
+    overflow-x: hidden;
+}
+
+/* ===== NAVBAR ===== */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* ===== HERO ===== */
+
+.frontpage {
+    width: 95%;
+    min-height: 83vh;
+    margin: 10px auto 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background-image: url("https://potterdb.com/_next/static/media/hogwarts_express.64b977d5.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid #0be677;
+    border-radius: 10px;
+}
+
+.frontpage-text h1 {
+    font-size: clamp(2rem, 5vw, 3.75rem);
+    margin-bottom: 15px;
+}
+
+.frontpage-text p {
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    line-height: 1.5;
+}
+
+/* ===== INFORMATION CARDS ===== */
+
+/* Laptop: 4 cards */
+
+.second-section {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 90%;
+    margin: 0 auto 50px;
+    gap: 20px;
+}
+
+.second-section .text {
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+.second-section .text h2 {
+    font-size: 1.5rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.second-section .text p {
+    font-size: 1.125rem;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* ===== DATABASE ===== */
+
+.third-section {
+    width: 85%;
+    margin: auto;
+    margin-bottom: 40px;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+.third-section .database {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.third-section .database a {
+    text-decoration: none;
+    background: #0be677;
+    padding: 12px 25px;
+    border-radius: 30px;
+}
+
+/* ===== FOOTER ===== */
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+}
+
+.footer-section a {
+    text-decoration: none;
+}
+
+/* ===== TABLET ===== */
+
+@media (max-width: 992px) {
 
     .second-section {
-        display: flex;
-        height: fit-content;
-        justify-content: center;
-        margin-bottom: 50px;
-        gap: 20px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 94%;
+        gap: 15px;
     }
 
     .second-section .text {
-        width: 20%;
-        border: 2px white solid;
-        padding: 25px;
-        border-radius: 5px;
+        padding: 18px;
     }
 
     .second-section .text h2 {
-        font-size: 1.5rem;
-        line-height: 2rem;
-        margin-bottom: 20px;
+        font-size: 1.2rem;
     }
 
     .second-section .text p {
-        font-size: 1.125rem;
-        line-height: 1.75rem;
+        font-size: 1rem;
+    }
+
+    .frontpage {
+        min-height: 65vh;
+    }
+
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    nav img {
+        width: 75px !important;
+        height: 75px !important;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links .links {
+        font-size: 13px;
+    }
+
+    .frontpage {
+        width: 94%;
+        min-height: 50vh;
+        padding: 20px 10px;
+    }
+
+    .frontpage-text h1 {
+        font-size: 2.2rem;
+    }
+
+    .frontpage-text p {
+        font-size: 1rem;
+    }
+
+    /* TWO CARDS PER ROW */
+
+    .second-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 94%;
+        gap: 10px;
+    }
+
+    .second-section .text {
+        padding: 12px;
+    }
+
+    .second-section .text h2 {
+        font-size: 1rem;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+
+    .second-section .text p {
+        font-size: 0.8rem;
+        line-height: 1.5;
     }
 
     .third-section {
-        border: 2px white solid;
-        text-align: center;
-        width: 85%;
-        margin: auto;
-        border-radius: 5px;
-        padding: 20px;
-        margin-bottom: 40px;
+        width: 94%;
+        padding: 15px;
     }
 
     .third-section h3 {
-        font-size: 1.5rem;
-        line-height: 3.5rem;
-    }
-
-    .third-section a {
-        font-weight: 550;
-        /* border: 2px white solid; */
-        font-size: 1rem;
-        line-height: 1.1rem;
-        text-decoration: none;
-        background-color: #0be677;
-        padding: 12px 50px;
-        border-radius: 30px;
-
-    }
-
-    .third-section a:hover {
-        background: #08c965;
-
+        font-size: 1.3rem;
+        line-height: 2rem;
     }
 
     .third-section .database {
-        display: flex;
-        justify-content: center;
-        gap: 20px;
+        flex-direction: column;
     }
+
+    .third-section .database a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+
+    .copyright {
+        text-align: center;
+    }
+
+    #top {
+        position: fixed;
+        right: 15px;
+        bottom: 15px;
+    }
+
+}
+
+/* ===== SMALL PHONES ===== */
+
+@media (max-width: 360px) {
+
+    .second-section .text {
+        padding: 9px;
+    }
+
+    .second-section .text h2 {
+        font-size: 0.85rem;
+    }
+
+    .second-section .text p {
+        font-size: 0.75rem;
+    }
+
+}
+
 </style>
 
 <body>
